@@ -13,7 +13,7 @@
 const num = parseInt(prompt(`Ingresa un número, que no sea mayor de 50`));
 //Escribo el condicional para que si ingresan caracterés especiales, números negativos o números mayores a 50 no se ejecute el bucle
 if (isNaN(num) || num < 0 || num > 50) {
-  alert(`Ingresaste un valor invalido, intenalo nuevamente`);
+  alert(`Ingresaste un valor invalido, intentalo nuevamente`);
 } else {
   //Elijo el bucle for porque se van a recorrer distintos tipos de números y controla la cantidad de lineas dependiendo el número que ingresen
   for (let numero = num; numero >= 1; numero--) {
